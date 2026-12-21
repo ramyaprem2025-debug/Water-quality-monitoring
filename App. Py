@@ -1,0 +1,32 @@
+
+import streamlit as st
+
+st.set_page_config(
+    page_title="Water Quality Monitoring",
+    page_icon="💧",
+    layout="wide"
+)
+
+st.title("💧 Water Quality Monitoring System")
+
+st.write("AI-Based Six Taluk Comparison")
+
+st.success("Dashboard Created Successfully!")
+
+st.header("Water Quality Parameters")
+
+col1, col2 = st.columns(2)
+
+with col1:
+    st.metric("pH Level", "7.2")
+
+with col2:
+    st.metric("TDS Level", "250 ppm")
+
+col3, col4 = st.columns(2)
+
+with col3:
+    st.metric("Turbidity", "2 NTU")
+
+with col4:
+    st.metric("Temperature", "28 °C")
